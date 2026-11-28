@@ -2,7 +2,8 @@
 
 A modern web application for **Panipat Institute of Engineering and Technology (PIET)** that streamlines the process of submitting, tracking, and managing research incentive claims for faculty members.
 
-> **Live:** [https://incentives.piet.co.in](https://incentives.piet.co.in)
+> **Live in Production:** [https://incentives.piet.co.in](https://incentives.piet.co.in)  
+> **Production Impact:** **₹15,00,000+ (₹15L+)** in faculty research incentive claims processed end-to-end.
 
 ---
 
